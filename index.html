@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tushar Gulia – Resume</title>
+
+  <!-- Fonts: Retro meets Futurism -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Playfair+Display:wght@600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Share Tech Mono', monospace;
+      background: radial-gradient(ellipse at top left, #f2f7f7, #cddde5, #0c0f1c 85%);
+      color: #00333a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      border-bottom: 1px solid #00ffee33;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: 0 0 15px #b2f5f544;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      font-family: 'Playfair Display', serif;
+      color: #003f44;
+      letter-spacing: 1px;
+      text-shadow: 0 0 6px #00ffee55;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #004d55;
+      font-family: 'Share Tech Mono', monospace;
+      margin-top: 8px;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: #004d55;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ffee;
+      text-shadow: 0 0 5px #00ffee88;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid #00ffee33;
+      backdrop-filter: blur(12px);
+      padding: 40px;
+      border-radius: 14px;
+      max-width: 820px;
+      width: 100%;
+      box-shadow: 0 0 25px #00ffee1a;
+      transition: 0.3s ease;
+    }
+
+    .glass-panel:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 35px #00ffee33;
+    }
+
+    h2 {
+      color: #003f44;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #00ffee22;
+      padding-bottom: 6px;
+      text-shadow: 0 0 8px #00ffee44;
+    }
+
+    p, li {
+      margin-bottom: 15px;
+      color: #222f30;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      color: #00ffee88;
+      background: rgba(255, 255, 255, 0.05);
+      border-top: 1px solid #00ffee22;
+    }
+
+    @media (max-width: 600px) {
+      .glass-panel {
+        padding: 25px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TUSHAR GULIA</h1>
+    <p>B.Tech CSE — Bennett University</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="glass-panel">
+      <h2>About Me</h2>
+      <p>I am Tushar Gulia, a forward-focused Computer Science Engineering student at Bennett University, specializing in Artificial Intelligence and Machine Learning. I thrive on solving real-world problems with futuristic technologies and building elegant digital experiences.</p>
+
+      <h2>Skills</h2>
+      <ul>
+        <li>Python, JavaScript</li>
+        <li>Machine Learning, Deep Learning</li>
+        <li>TensorFlow, scikit-learn</li>
+        <li>Data Analysis & Visualization</li>
+        <li>Modern Web Development (HTML, CSS, JS)</li>
+      </ul>
+
+      <h2>Education</h2>
+      <p><strong>B.Tech in Computer Science Engineering</strong><br/>
+      Bennett University, 2022–2026</p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Tushar Gulia — Architect of Tomorrow.
+  </footer>
+</body>
+</html>

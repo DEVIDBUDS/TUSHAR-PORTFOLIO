@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects – Tushar Gulia</title>
+
+  <!-- Fonts: Retro meets Futurism -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Playfair+Display:wght@600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Share Tech Mono', monospace;
+      background: radial-gradient(ellipse at top left, #f2f7f7, #cddde5, #0c0f1c 85%);
+      color: #00333a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      border-bottom: 1px solid #00ffee33;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: 0 0 15px #b2f5f544;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      font-family: 'Playfair Display', serif;
+      color: #003f44;
+      letter-spacing: 1px;
+      text-shadow: 0 0 6px #00ffee55;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: #004d55;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ffee;
+      text-shadow: 0 0 5px #00ffee88;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      padding: 60px 20px 40px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      margin-bottom: 40px;
+      color: #003f44;
+      text-shadow: 0 0 8px #00ffee44;
+    }
+
+    .projects-list {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      max-width: 800px;
+      width: 100%;
+    }
+
+    .project-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid #00ffee33;
+      backdrop-filter: blur(12px);
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 0 25px #00ffee1a;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 35px #00ffee33;
+    }
+
+    .project-card h3 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1.4rem;
+      color: #00ffee;
+      margin-bottom: 12px;
+      text-shadow: 0 0 6px #00ffee88;
+    }
+
+    .project-card p {
+      font-size: 1rem;
+      color: #222f30;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      color: #00ffee88;
+      background: rgba(255, 255, 255, 0.05);
+      border-top: 1px solid #00ffee22;
+    }
+
+    @media (max-width: 700px) {
+      .project-card {
+        padding: 20px;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PROJECTS — TUSHAR GULIA</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ...head section remains the same... -->
+<main>
+  <h2>Crafted Innovations in AI</h2>
+  <div class="projects-list">
+
+    <div class="project-card">
+      <h3>Fake News Detection</h3>
+      <p>A Natural Language Processing solution that identifies deceptive articles with high precision using TF-IDF and classification models.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Image Classification with CNNs</h3>
+      <p>Designed a Convolutional Neural Network in TensorFlow to accurately classify visual data from the CIFAR-10 dataset.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Student Performance Predictor</h3>
+      <p>Used regression algorithms to forecast academic performance from behavioral, attendance, and grading metrics.</p>
+    </div>
+
+    <!-- ✅ New Project Added Below -->
+    <div class="project-card">
+      <h3>Fraud Detection for Transactions</h3>
+      <p>Developed a real-time fraud detection system using machine learning to identify suspicious banking transactions based on patterns and anomalies.</p>
+    </div>
+
+  </div>
+</main>
+<!-- ...footer remains the same... -->
+
+
+  <footer>
+    &copy; 2025 Tushar Gulia — Architect of Tomorrow.
+  </footer>
+</body>
+</html>

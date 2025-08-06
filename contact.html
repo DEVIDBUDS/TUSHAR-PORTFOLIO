@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact – Tushar Gulia</title>
+
+  <!-- Fonts: Retro meets Futurism -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Playfair+Display:wght@600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Share Tech Mono', monospace;
+      background: radial-gradient(ellipse at top left, #f2f7f7, #cddde5, #0c0f1c 85%);
+      color: #00333a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+      border-bottom: 1px solid #00ffee33;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: 0 0 15px #b2f5f544;
+    }
+
+    header h1 {
+      font-size: 2.6rem;
+      font-family: 'Playfair Display', serif;
+      color: #003f44;
+      letter-spacing: 1px;
+      text-shadow: 0 0 6px #00ffee55;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: #004d55;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ffee;
+      text-shadow: 0 0 5px #00ffee88;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid #00ffee33;
+      backdrop-filter: blur(12px);
+      padding: 40px;
+      border-radius: 14px;
+      max-width: 620px;
+      width: 100%;
+      box-shadow: 0 0 25px #00ffee1a;
+      transition: 0.3s ease;
+    }
+
+    .glass-panel:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 35px #00ffee33;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: #003f44;
+      text-shadow: 0 0 8px #00ffee44;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+      color: #004d55;
+      letter-spacing: 0.5px;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: transparent;
+      border: 1px solid #00ffee33;
+      color: #00333a;
+      padding: 12px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-family: 'Share Tech Mono', monospace;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #00ffee;
+      box-shadow: 0 0 8px #00ffee88;
+    }
+
+    button {
+      width: 100%;
+      background-color: #00ffee15;
+      color: #003f44;
+      border: 1px solid #00ffee44;
+      padding: 12px;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-weight: bold;
+      font-family: 'Orbitron', sans-serif;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #00ffee33;
+      box-shadow: 0 0 12px #00ffee;
+      transform: scale(1.02);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      color: #00ffee88;
+      background: rgba(255, 255, 255, 0.05);
+      border-top: 1px solid #00ffee22;
+    }
+
+    @media (max-width: 600px) {
+      .glass-panel {
+        padding: 25px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CONTACT — TUSHAR GULIA</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="glass-panel">
+      <h2>Establish Secure Communication</h2>
+      <form action="mailto:tushar@example.com" method="POST" enctype="text/plain">
+        <label for="name">Your Title</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Ambassador Thorne" required>
+
+        <label for="email">Return Channel</label>
+        <input type="email" id="email" name="email" placeholder="e.g. thorne@elysian.node" required>
+
+        <label for="message">Encrypted Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Compose your encrypted missive..." required></textarea>
+
+        <button type="submit">Transmit</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Tushar Gulia — Architect of Tomorrow.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* styles.css */
+
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Share+Tech+Mono&display=swap');
+
+/* CSS Variables */
+:root {
+  --teal-dark: #004d4f;
+  --teal-light: #00e6dd;
+  --teal-glow: #00fff3;
+  --white-glass: rgba(255, 255, 255, 0.35);
+  --glass-blur: blur(5px);
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonts and Background */
+body {
+  font-family: 'Share Tech Mono', monospace;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #000000, #050d0d);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Header Styling */
+header {
+  background-color: var(--teal-dark);
+  padding: 1rem 2rem;
+  box-shadow: 0 0 30px var(--teal-glow);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--teal-light);
+  text-shadow: 0 0 10px var(--teal-glow);
+}
+
+/* Main Content Styling */
+main {
+  max-width: 800px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: var(--white-glass);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: all 0.3s ease;
+}
+
+/* Section Headings */
+main h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--teal-light);
+  margin-bottom: 1rem;
+  text-shadow: 0 0 5px var(--teal-glow);
+}
+
+/* Paragraph Styling */
+main p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #e0e0e0;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #ccc;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #555;
+  border-radius: 5px;
+  background-color: #1a1a1a;
+  color: #fff;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+/* Submit Button */
+button[type="submit"] {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--teal-dark);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  font-family: 'Share Tech Mono', monospace;
+  box-shadow: 0 0 15px var(--teal-glow);
+  transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--teal-light);
+  color: #000;
+}
+
+/* Footer Styling */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  main {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  main h2 {
+    font-size: 1.5rem;
+  }
+}
